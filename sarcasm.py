@@ -89,7 +89,7 @@ model.fit(X_train_vec, y_train)
 y_pred = model.predict(X_test_vec)
 accuracy = accuracy_score(y_test, y_pred)
 
-print("\n🔥 Model Accuracy:", round(accuracy * 100, 2), "%")
+print("\n Model Accuracy:", round(accuracy * 100, 2), "%")
 
 # ------------------------------------------
 # Prediction Function
